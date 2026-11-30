@@ -10,7 +10,8 @@ I am a Computer Science student in the College of Engineering at the University 
 
 ## Featured Projects
 
-...
+* **C++ Quiz game:**  *[https://github.com/oj9250905-ops/cpp-trivia-quiz-engine]*
+* **Rock-Paper-Scissors game:** *[https://github.com/oj9250905-ops/cpp-rock-paper-scissors]*
 
 ## Connect With Me
 * **LinkendIn:** *[www.linkedin.com/in/oscar-martinez-08baab316]*
