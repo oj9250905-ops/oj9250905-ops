@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Oscar Martinez
 
-<!--
-**oj9250905-ops/oj9250905-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science student in the College of Engineering at the University of Illinois Chicago (UIC) focused on software engineering, systems programming, and data structures. I enjoy building reliable, memory-safe applications from the ground up—ranging from low-level command-line engines to interactive simulations. Currently, I am sharpening my skills in **C, C++, Python, and Linux development**, and looking ahead to software engineering internships where I can build impactful backend and systems software.
 
-Here are some ideas to get you started:
+## Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Languages:** C, C++, Python, SQL, HTML/CSS
+* **Tools and enviorment:** Linux, (Ubuntu/WSL), Git/GitHub, GDB, Valgrind, VS Code
+* **Core Concepts** Data Structures & Algorithms, Dynamic Memory Management, Object-Oriented Design, File Parsing
+
+## Featured Projects
+
+...
+
+## Connect With Me
+* **LinkendIn:** *[www.linkedin.com/in/oscar-martinez-08baab316]*
+* **Email:** *[oscarjrm811@gmail.com]*
